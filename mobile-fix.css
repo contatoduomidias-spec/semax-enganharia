@@ -1,0 +1,11 @@
+@media (max-width: 620px) {
+  .hero h1 {
+    font-size: clamp(50px, 14.3vw, 58px);
+    letter-spacing: -.075em;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
