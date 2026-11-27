@@ -123,3 +123,14 @@
   .contact-option { min-height: 112px; }
   .contact-option strong { font-size: 27px; }
 }
+.contact-direct, .contact-heading { min-width: 0; }
+.contact-option.email-option strong { font-size: clamp(19px, 2.3vw, 30px); overflow-wrap: anywhere; }
+.careers { padding: 28px 4px; border-bottom: 1px solid #9eb0ba; }
+.careers h3 { color: var(--navy); font-size: 23px; margin: 0 0 12px; }
+.careers p { font-size: 16px; line-height: 1.7; margin: 0; }
+.careers a { color: var(--navy); text-decoration: underline; overflow-wrap: anywhere; }
+.social-links { display: flex; flex-wrap: wrap; gap: 16px 28px; padding-top: 24px; }
+.social-links a { padding: 12px 0; font-size: 16px; color: var(--navy); text-decoration: underline; }
+@media (min-width: 981px) { .clients .client-logos { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 901px) { .project-card:last-child { grid-column: span 3; } }
+@media (min-width: 621px) and (max-width: 900px) { .project-card:last-child { grid-column: span 2; } }

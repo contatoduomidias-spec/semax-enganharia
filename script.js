@@ -19,7 +19,6 @@ const projects=[
   {title:'Unidade Administrativa',client:'Laboratório FEMME',area:'551 m²',time:'45 dias',image:'./assets/projeto-femme.jpg'},
   {title:'Toledo do Brasil',client:'Toledo do Brasil',area:'700 m²',time:'90 dias',image:'./assets/projeto-toledo.jpg'},
   {title:'Conforto Médico',client:'Hospital Alemão Oswaldo Cruz',area:'90 m²',time:'60 dias',image:'./assets/projeto-haoc.jpg'},
-  {title:'Companhia Brasileira de Cartuchos - CBC',client:'CBC',area:'216 m²',time:'60 dias',image:'./assets/projeto-cbc.jpg'},
   {title:'Igreja Universal do Brasil',client:'Igreja Universal do Brasil',area:'741 m²',time:'180 dias',image:'./assets/projeto-iurd.jpg'}
 ];
 const dialog=document.querySelector('.project-dialog');
